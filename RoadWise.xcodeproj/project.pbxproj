@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 90;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -15,6 +15,8 @@
 		9E00E6402EE270340035D407 /* RoadWiseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E00E63F2EE270340035D407 /* RoadWiseTests.swift */; };
 		9E00E64A2EE270340035D407 /* RoadWiseUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E00E6492EE270340035D407 /* RoadWiseUITests.swift */; };
 		9E00E64C2EE270340035D407 /* RoadWiseUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E00E64B2EE270340035D407 /* RoadWiseUITestsLaunchTests.swift */; };
+		9E00E6612EE280000035D407 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E00E6602EE280000035D407 /* LocationManager.swift */; };
+		9E00E6632EE280000035D407 /* ClaudeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E00E6622EE280000035D407 /* ClaudeService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -46,29 +48,25 @@
 		9E00E6452EE270340035D407 /* RoadWiseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoadWiseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9E00E6492EE270340035D407 /* RoadWiseUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadWiseUITests.swift; sourceTree = "<group>"; };
 		9E00E64B2EE270340035D407 /* RoadWiseUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadWiseUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		9E00E6602EE280000035D407 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		9E00E6622EE280000035D407 /* ClaudeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9E00E6262EE270240035D407 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9E00E6382EE270340035D407 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9E00E6422EE270340035D407 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -82,6 +80,7 @@
 				9E00E62A2EE270240035D407 /* Products */,
 			);
 			sourceTree = "<group>";
+			usesTabs = 1;
 		};
 		9E00E62A2EE270240035D407 /* Products */ = {
 			isa = PBXGroup;
@@ -99,6 +98,8 @@
 				9E00E62C2EE270240035D407 /* RoadWiseApp.swift */,
 				9E00E62E2EE270240035D407 /* ContentView.swift */,
 				9E00E6302EE270240035D407 /* Item.swift */,
+				9E00E6602EE280000035D407 /* LocationManager.swift */,
+				9E00E6622EE280000035D407 /* ClaudeService.swift */,
 				9E00E6322EE270320035D407 /* Assets.xcassets */,
 				9E00E6342EE270320035D407 /* Preview Content */,
 			);
@@ -142,8 +143,6 @@
 				9E00E6272EE270240035D407 /* Resources */,
 			);
 			buildRules = (
-			);
-			dependencies = (
 			);
 			name = RoadWise;
 			productName = RoadWise;
@@ -194,7 +193,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1540;
+				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					9E00E6282EE270240035D407 = {
 						CreatedOnToolsVersion = 15.4;
@@ -210,7 +209,6 @@
 				};
 			};
 			buildConfigurationList = 9E00E6242EE270240035D407 /* Build configuration list for PBXProject "RoadWise" */;
-			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -218,6 +216,7 @@
 				Base,
 			);
 			mainGroup = 9E00E6202EE270240035D407;
+			preferredProjectObjectVersion = 90;
 			productRefGroup = 9E00E62A2EE270240035D407 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -232,56 +231,46 @@
 /* Begin PBXResourcesBuildPhase section */
 		9E00E6272EE270240035D407 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				9E00E6362EE270320035D407 /* Preview Assets.xcassets in Resources */,
 				9E00E6332EE270320035D407 /* Assets.xcassets in Resources */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9E00E6392EE270340035D407 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9E00E6432EE270340035D407 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		9E00E6252EE270240035D407 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				9E00E62F2EE270240035D407 /* ContentView.swift in Sources */,
 				9E00E6312EE270240035D407 /* Item.swift in Sources */,
 				9E00E62D2EE270240035D407 /* RoadWiseApp.swift in Sources */,
+				9E00E6612EE280000035D407 /* LocationManager.swift in Sources */,
+				9E00E6632EE280000035D407 /* ClaudeService.swift in Sources */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9E00E6372EE270340035D407 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				9E00E6402EE270340035D407 /* RoadWiseTests.swift in Sources */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9E00E6412EE270340035D407 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				9E00E64C2EE270340035D407 /* RoadWiseUITestsLaunchTests.swift in Sources */,
 				9E00E64A2EE270340035D407 /* RoadWiseUITests.swift in Sources */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
@@ -299,7 +288,7 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		9E00E64D2EE270340035D407 /* Debug */ = {
+		9E00E64D2EE270340035D407 /* Debug configuration for PBXProject "RoadWise" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -357,12 +346,13 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		9E00E64E2EE270340035D407 /* Release */ = {
+		9E00E64E2EE270340035D407 /* Release configuration for PBXProject "RoadWise" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -413,12 +403,13 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		9E00E6502EE270340035D407 /* Debug */ = {
+		9E00E6502EE270340035D407 /* Debug configuration for PBXNativeTarget "RoadWise" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -426,19 +417,22 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"RoadWise/Preview Content\"";
+				DEVELOPMENT_TEAM = U6JD6BX7J4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "We need that local";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = jack.RoadWise;
+				PRODUCT_BUNDLE_IDENTIFIER = jack.RoadWise6;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -446,7 +440,7 @@
 			};
 			name = Debug;
 		};
-		9E00E6512EE270340035D407 /* Release */ = {
+		9E00E6512EE270340035D407 /* Release configuration for PBXNativeTarget "RoadWise" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -454,19 +448,22 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"RoadWise/Preview Content\"";
+				DEVELOPMENT_TEAM = U6JD6BX7J4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "We need that local";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = jack.RoadWise;
+				PRODUCT_BUNDLE_IDENTIFIER = jack.RoadWise6;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -474,10 +471,9 @@
 			};
 			name = Release;
 		};
-		9E00E6532EE270340035D407 /* Debug */ = {
+		9E00E6532EE270340035D407 /* Debug configuration for PBXNativeTarget "RoadWiseTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -493,10 +489,9 @@
 			};
 			name = Debug;
 		};
-		9E00E6542EE270340035D407 /* Release */ = {
+		9E00E6542EE270340035D407 /* Release configuration for PBXNativeTarget "RoadWiseTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -512,10 +507,9 @@
 			};
 			name = Release;
 		};
-		9E00E6562EE270340035D407 /* Debug */ = {
+		9E00E6562EE270340035D407 /* Debug configuration for PBXNativeTarget "RoadWiseUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -529,10 +523,9 @@
 			};
 			name = Debug;
 		};
-		9E00E6572EE270340035D407 /* Release */ = {
+		9E00E6572EE270340035D407 /* Release configuration for PBXNativeTarget "RoadWiseUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -552,37 +545,33 @@
 		9E00E6242EE270240035D407 /* Build configuration list for PBXProject "RoadWise" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9E00E64D2EE270340035D407 /* Debug */,
-				9E00E64E2EE270340035D407 /* Release */,
+				9E00E64D2EE270340035D407 /* Debug configuration for PBXProject "RoadWise" */,
+				9E00E64E2EE270340035D407 /* Release configuration for PBXProject "RoadWise" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		9E00E64F2EE270340035D407 /* Build configuration list for PBXNativeTarget "RoadWise" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9E00E6502EE270340035D407 /* Debug */,
-				9E00E6512EE270340035D407 /* Release */,
+				9E00E6502EE270340035D407 /* Debug configuration for PBXNativeTarget "RoadWise" */,
+				9E00E6512EE270340035D407 /* Release configuration for PBXNativeTarget "RoadWise" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		9E00E6522EE270340035D407 /* Build configuration list for PBXNativeTarget "RoadWiseTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9E00E6532EE270340035D407 /* Debug */,
-				9E00E6542EE270340035D407 /* Release */,
+				9E00E6532EE270340035D407 /* Debug configuration for PBXNativeTarget "RoadWiseTests" */,
+				9E00E6542EE270340035D407 /* Release configuration for PBXNativeTarget "RoadWiseTests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		9E00E6552EE270340035D407 /* Build configuration list for PBXNativeTarget "RoadWiseUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9E00E6562EE270340035D407 /* Debug */,
-				9E00E6572EE270340035D407 /* Release */,
+				9E00E6562EE270340035D407 /* Debug configuration for PBXNativeTarget "RoadWiseUITests" */,
+				9E00E6572EE270340035D407 /* Release configuration for PBXNativeTarget "RoadWiseUITests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
